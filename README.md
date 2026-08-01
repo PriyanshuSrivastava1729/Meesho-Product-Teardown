@@ -6,7 +6,7 @@ This project explores how Meesho can improve monetization without compromising i
 
 Using primary research, user interviews, competitive benchmarking, and product strategy frameworks, our team identified key trust gaps in the customer journey and designed three monetization features supported by an interactive prototype, revenue guesstimates, and a product metrics framework.
 
-📄 **Full Presentation:** [Product_Teardown_Meesho.pdf](Product_Teardown_Meesho.pdf)
+📄 **Full Presentation:** [Meesho_Product_Teardown.pdf](Meesho_Product_Teardown.pdf)
 
 🎨 **Interactive Prototype:** 🔗 [View Prototype](https://amaranth-filippa-98.tiiny.site)
 
@@ -102,9 +102,3 @@ The remaining work—including secondary research, user journey mapping, competi
 - Business Guesstimation
 - Product Metrics
 - North Star Metrics
-
-## 📄 Complete Case Study
-
-👉 [View Full Presentation](https://drive.google.com/file/d/1btI9ckMi91kWKOSHmuboSedomvmFJFQM/view?usp=sharing)
-
-👉 [View Interactive Prototype](https://amaranth-filippa-98.tiiny.site)
